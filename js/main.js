@@ -65,3 +65,48 @@ if (itemList) {
     savedCount.textContent = savedIds.length;
   });
 }
+
+let activeCategory = "All";
+let query = "";
+
+// Keep category and search tests together so neither overwrites the other.
+function update() {
+  const shown = items.filter(item =>
+    (activeCategory === "All" || item.category === activeCategory) &&
+    item.title.toLowerCase().includes(query)
+  );
+  renderItems(shown);
+}
+
+if (itemList) {
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  // Connect each category control to the shared filter state.
+  filterButtons.forEach(button => {
+    // Set the active category and refresh all button states.
+    button.addEventListener("click", () => {
+      activeCategory = button.dataset.category;
+      // Keep visual and accessible filter states consistent.
+      filterButtons.forEach(filter => {
+        const isActive = filter === button;
+        filter.classList.toggle("is-active", isActive);
+        filter.setAttribute("aria-pressed", isActive);
+      });
+      update();
+    });
+  });
+  // Search on each input change, ignoring capital letters.
+  document.querySelector("#searchBox").addEventListener("input", event => {
+    query = event.target.value.toLowerCase();
+    update();
+  });
+}
+
+const readMoreBtn = document.querySelector("#readMoreBtn");
+if (readMoreBtn) {
+  // Expand or collapse extra joining information on the guide page.
+  readMoreBtn.addEventListener("click", () => {
+    const isHidden = document.querySelector("#moreText").classList.toggle("d-none");
+    readMoreBtn.textContent = isHidden ? "Read more" : "Show less";
+    readMoreBtn.setAttribute("aria-expanded", !isHidden);
+  });
+}
