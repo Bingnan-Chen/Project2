@@ -76,7 +76,7 @@ const items = [
     "category": "Performances",
     "description": "Connect with campus life through a group dance piece.",
     "image": "images/hero-stage.jpg",
-    "alt": "Dancers performing onstage under purple lights",
+    "alt": "Club dancers in light-coloured outfits posing together onstage",
     "level": "Selected performers",
     "format": "Campus event"
   }
