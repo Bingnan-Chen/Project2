@@ -110,3 +110,77 @@ if (readMoreBtn) {
     readMoreBtn.setAttribute("aria-expanded", !isHidden);
   });
 }
+
+const form = document.querySelector("#contactForm");
+
+// Show a specific error and connect it to the invalid control.
+function showError(input, message) {
+  input.classList.add("is-invalid");
+  input.setAttribute("aria-invalid", "true");
+  document.querySelector(`#${input.id}Feedback`).textContent = message;
+}
+
+// Remove old feedback before testing a field again.
+function clearError(input) {
+  input.classList.remove("is-invalid");
+  input.setAttribute("aria-invalid", "false");
+  document.querySelector(`#${input.id}Feedback`).textContent = "";
+}
+
+// Check required, email and minimum-length rules.
+function checkField(input) {
+  clearError(input);
+  if (input.validity.valueMissing) {
+    if (input.id === "consent") {
+      showError(input, "Please tick this box to agree to be contacted.");
+    } else if (input.id === "topic") {
+      showError(input, "Please choose a topic.");
+    } else {
+      showError(input, `Please enter your ${document.querySelector(`label[for="${input.id}"]`).textContent.toLowerCase()}.`);
+    }
+    return false;
+  }
+  if (input.validity.typeMismatch) {
+    showError(input, "Enter a valid email address.");
+    return false;
+  }
+  if (input.minLength > 0 && input.value.length < input.minLength) {
+    showError(input, `Please write at least ${input.minLength} characters.`);
+    return false;
+  }
+  return true;
+}
+
+if (form) {
+  const message = document.querySelector("#message");
+  const charCount = document.querySelector("#charCount");
+  const confirmBox = document.querySelector("#confirmBox");
+  // Count the message characters whenever the visitor edits the message.
+  message.addEventListener("input", () => {
+    charCount.textContent = `${message.value.length} / 500 characters`;
+  });
+  // Check every field, focus the first error and confirm safe text on success.
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    confirmBox.classList.add("d-none");
+    let allGood = true;
+    // Give every required field its own feedback.
+    form.querySelectorAll("[required]").forEach(field => {
+      if (!checkField(field)) allGood = false;
+    });
+    if (!allGood) {
+      form.querySelector(".is-invalid").focus();
+      return;
+    }
+    const firstName = document.querySelector("#firstName");
+    confirmBox.textContent = `Thanks, ${firstName.value}! Your message passed the checks. This demonstration form does not send messages.`;
+    confirmBox.classList.remove("d-none");
+    form.reset();
+    charCount.textContent = "0 / 500 characters";
+  });
+  // Clear or refresh existing errors as the visitor corrects them.
+  form.addEventListener("input", event => {
+    confirmBox.classList.add("d-none");
+    if (event.target.classList.contains("is-invalid")) checkField(event.target);
+  });
+}
