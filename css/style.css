@@ -33,7 +33,7 @@ a { color: var(--bs-primary-fg); }
 .intro { font-size: 20px; }
 .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 2px; }
 #clubCarousel { max-width: 1000px; margin-left: auto; margin-right: auto; }
-.hero-image { height: auto; }
+.hero-image { aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center; }
 .activity-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .card h3 { font-size: 24px; }
 .saved-badge, .confirmation { padding: var(--space-sm) var(--space-md); border: 1px solid var(--line); border-radius: var(--radius); }
