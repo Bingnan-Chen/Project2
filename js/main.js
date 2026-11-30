@@ -1,5 +1,6 @@
 // AI tools: ChatGPT helped draft and review this project using the Week 9–11
-// class examples. The README describes the scope of this assistance.
+// class examples. Claude reviewed the project and suggested CSS corrections.
+// The README describes the scope of this assistance.
 
 const themeBtn = document.querySelector("#themeBtn");
 
