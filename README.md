@@ -24,8 +24,9 @@ No localStorage, fetch, backend, registration or payment is used. The form does
 not send or store messages; its confirmation reports validation only.
 
 ## Image credits
-Photos and club logo were supplied by Bingnan Chen for Project 1 and reused
-with permission for this coursework. Descriptions correspond to the photographs.
+Photos and club logo were supplied by Bingnan Chen (KJHDC club photos).
+Some were first used in Project 1; additional photos were supplied for Project 2.
+Descriptions correspond to the photographs.
 The same club images may illustrate more than one activity; they are not
 presented as documentation of a newly scheduled event.
 Bootstrap files are the instructor-supplied v6.0.0-alpha.1 distribution.
@@ -39,8 +40,8 @@ are in design/. The blueprint is a plan for layout and states, not a second webs
 I used ChatGPT to help with drafting and ideas, reviewing code, preparing
 Figma design plans, and checking the project requirements. ChatGPT also
 assisted with debugging and website deployment. The structure and techniques
-follow the supplied course examples. The photographs and club material come
-from my earlier project. I am responsible for reviewing this work and
+follow the supplied course examples. The club material and some photographs come
+from my earlier project; additional club photos were supplied for Project 2. I am responsible for reviewing this work and
 understanding and explaining the submitted code.
 Claude was used to review the project and suggest CSS corrections.
 
