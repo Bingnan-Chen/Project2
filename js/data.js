@@ -15,8 +15,8 @@ const items = [
     "title": "Jazz Workshop",
     "category": "Workshops",
     "description": "Explore musicality, lines and expressive movement.",
-    "image": "images/bingnan-chen.jpg",
-    "alt": "Bingnan Chen posing with one hand above her head",
+    "image": "images/jazz-workshop.jpg",
+    "alt": "Three dancers practising choreography in a wooden-floor studio",
     "level": "Open level",
     "format": "Group class"
   },
