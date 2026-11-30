@@ -43,6 +43,12 @@ a { color: var(--bs-primary-fg); }
 .quick-facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
 .quick-facts > div { padding: var(--space-sm); border: 1px solid var(--line); border-radius: var(--radius); }
 .quick-facts p { margin-bottom: 0; }
+.guide-photo { aspect-ratio: 16 / 9; object-fit: cover; }
+.info-card h2 { font-size: 24px; }
+.info-card h3 { font-size: 20px; margin-top: var(--space-lg); }
+.guide-main section + section { margin-top: var(--space-lg); }
+.guide-main .accordion-item { margin-bottom: var(--space-sm); padding: var(--space-sm) var(--space-md); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.guide-main summary { font-weight: 700; cursor: pointer; }
 .site-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-md); padding-top: var(--space-lg); padding-bottom: var(--space-lg); border-top: 1px solid var(--line); }
 :focus-visible { outline: 3px solid var(--bs-primary-focus-ring); outline-offset: 3px; }
 @media (max-width: 991px) { .hero-image { height: 420px; } }
