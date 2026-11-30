@@ -25,8 +25,8 @@ const items = [
     "title": "Chinese Classical Dance",
     "category": "Workshops",
     "description": "Explore flowing gestures and control through dance.",
-    "image": "images/workshop-dance.jpg",
-    "alt": "Four dancers performing a group pose in a glass-windowed hall",
+    "image": "images/classical-dance.jpg",
+    "alt": "Chinese classical dancers in colourful flowing costumes posing together onstage",
     "level": "Open level",
     "format": "Style introduction"
   },
@@ -45,8 +45,8 @@ const items = [
     "title": "N Group Practice",
     "category": "Teams",
     "description": "Build confidence and learn with a supportive group.",
-    "image": "images/workshop-poster.jpg",
-    "alt": "Dancers learning a routine together in a studio",
+    "image": "images/stage-performance.jpg",
+    "alt": "Dancers in casual outfits performing together on a dark stage",
     "level": "Developing dancers",
     "format": "Team practice"
   },
