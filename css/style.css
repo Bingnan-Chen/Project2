@@ -32,8 +32,10 @@ body { font-family: Inter, Arial, sans-serif; background: var(--paper); color: v
 a { color: var(--bs-primary-fg); }
 .intro { font-size: 20px; }
 .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 2px; }
-#clubCarousel { max-width: 1000px; margin-left: auto; margin-right: auto; }
-.hero-image { aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center; }
+.hero-image { height: 520px; object-fit: cover; }
+.hero-outdoor { object-position: center 80%; }
+.hero-classical { object-position: center 45%; }
+.hero-stage { object-position: center 75%; }
 .activity-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .card h3 { font-size: 24px; }
 .saved-badge, .confirmation { padding: var(--space-sm) var(--space-md); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -43,4 +45,5 @@ a { color: var(--bs-primary-fg); }
 .quick-facts p { margin-bottom: 0; }
 .site-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-md); padding-top: var(--space-lg); padding-bottom: var(--space-lg); border-top: 1px solid var(--line); }
 :focus-visible { outline: 3px solid var(--bs-primary-focus-ring); outline-offset: 3px; }
-@media (max-width: 575px) { h1 { font-size: 32px; } }
+@media (max-width: 991px) { .hero-image { height: 420px; } }
+@media (max-width: 575px) { .hero-image { height: 260px; } h1 { font-size: 32px; } }
