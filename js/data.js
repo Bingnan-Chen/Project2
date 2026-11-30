@@ -45,8 +45,8 @@ const items = [
     "title": "N Group Practice",
     "category": "Teams",
     "description": "Build confidence and learn with a supportive group.",
-    "image": "images/stage-performance.jpg",
-    "alt": "Dancers in casual outfits performing together on a dark stage",
+    "image": "images/n-group-practice.jpg",
+    "alt": "Club members practising choreography in a wooden-floor studio with exercise balls along the wall",
     "level": "Developing dancers",
     "format": "Team practice"
   },
@@ -65,8 +65,8 @@ const items = [
     "title": "Club Showcase",
     "category": "Performances",
     "description": "Share a prepared routine with an audience.",
-    "image": "images/showcase-group.jpg",
-    "alt": "Showcase performers posing together in rows onstage",
+    "image": "images/stage-performance.jpg",
+    "alt": "Dancers in casual outfits performing together on a dark stage",
     "level": "Entry requirements apply",
     "format": "Stage performance"
   },
