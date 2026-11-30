@@ -36,12 +36,13 @@ Desktop 1440px, mobile 390px, filtered/saved state and style guide exports
 are in design/. The blueprint is a plan for layout and states, not a second website.
 
 ## AI tools statement
-I used ChatGPT to help draft HTML, CSS and JavaScript, adapt the Week 9–11
-examples to my club content, prepare Figma planning materials and check the
-requirements. ChatGPT also assisted with debugging and deployment.
-The structure and techniques follow the supplied course examples. The photographs
-and club material come from my earlier project. I am responsible for reviewing
-the work and understanding and explaining the submitted code.
+I used ChatGPT to help with drafting and ideas, reviewing code, preparing
+Figma design plans, and checking the project requirements. ChatGPT also
+assisted with debugging and website deployment. The structure and techniques
+follow the supplied course examples. The photographs and club material come
+from my earlier project. I am responsible for reviewing this work and
+understanding and explaining the submitted code.
+Claude was used to review the project and suggest CSS corrections.
 
 ## Run locally
 Open the folder in VS Code and launch index.html with Live Server.
