@@ -24,7 +24,7 @@ No localStorage, fetch, backend, registration or payment is used. The form does
 not send or store messages; its confirmation reports validation only.
 
 ## Image credits
-Photos and club logo were supplied by Bingnan Chen (KJHDC club photos).
+Photos were supplied by Bingnan Chen (KJHDC club photos).
 Some were first used in Project 1; additional photos were supplied for Project 2.
 Descriptions correspond to the photographs.
 The same club images may illustrate more than one activity; they are not
