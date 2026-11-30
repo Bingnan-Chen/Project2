@@ -72,12 +72,12 @@ const items = [
   },
   {
     "id": 8,
-    "title": "Campus Performance",
+    "title": "Random Play Dance",
     "category": "Performances",
-    "description": "Connect with campus life through a group dance piece.",
-    "image": "images/hero-stage.jpg",
-    "alt": "Club dancers in light-coloured outfits posing together onstage",
-    "level": "Selected performers",
-    "format": "Campus event"
+    "description": "Join in when a familiar song plays and dance together with other club members.",
+    "image": "images/random-play-dance.jpg",
+    "alt": "Five club members posing together on a sunny grass field",
+    "level": "All levels welcome",
+    "format": "Social dance activity"
   }
 ];
