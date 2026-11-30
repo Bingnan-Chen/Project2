@@ -53,3 +53,11 @@ a { color: var(--bs-primary-fg); }
 :focus-visible { outline: 3px solid var(--bs-primary-focus-ring); outline-offset: 3px; }
 @media (max-width: 991px) { .hero-image { height: 420px; } }
 @media (max-width: 575px) { .hero-image { height: 260px; } h1 { font-size: 32px; } }
+
+/* Keep the Guide overview and information card aligned as one row. */
+.guide-photo { display: block; }
+.guide-top .info-card { height: 100%; }
+@media (min-width: 768px) {
+  .guide-top .guide-main > section { height: 100%; display: flex; flex-direction: column; }
+  .guide-top .guide-photo { flex-grow: 1; min-height: 0; object-fit: cover; }
+}
